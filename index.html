@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jonatan Marcelo Zavala Lopez — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Jonatan Marcelo Zavala Lopez</h1>
+    <p>Game Developer • Simulation Programmer • Computer Science</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I build gameplay systems, graphics showcases, and interactive simulations
+        using C++, C#, Unreal Engine 5, Unity, and OpenGL.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <!-- Filter buttons powered by JavaScript -->
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="unity">Unity</button>
+        <button class="filter-btn" data-filter="unreal">Unreal</button>
+        <button class="filter-btn" data-filter="graphics">Graphics / C++</button>
+      </div>
+
+      <div class="project-grid">
+        <article class="card" data-category="unity">
+          <h3>Spectral Rally: Racket 'n Rave</h3>
+          <p>Overworld movement, modular ScriptableObject dialogue, and puzzle managers built in Unity.</p>
+          <span class="tag">Unity</span>
+        </article>
+
+        <article class="card" data-category="graphics">
+          <h3>Persona 5-Inspired UI Showcase</h3>
+          <p>C++ and OpenGL graphics demo featuring FreeType fonts, Bezier bursts, and procedural starburst shaders.</p>
+          <span class="tag">C++ / OpenGL</span>
+        </article>
+
+        <article class="card" data-category="unreal">
+          <h3>The Expedition for the Abominable Grizzly Bat</h3>
+          <p>UE5 gameplay mechanics, orbital Moonerang projectile, and automated JSON playtest telemetry.</p>
+          <span class="tag">Unreal Engine 5</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        <a href="https://github.com/H0SHI04" target="_blank" rel="noopener">GitHub</a> •
+        <a href="mailto:youremail@example.com">Email Me</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Jonatan Marcelo Zavala Lopez</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
