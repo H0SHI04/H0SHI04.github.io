@@ -7,70 +7,111 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
- <div class="site-shell">
-  <header class="site-header">
-    <h1>Jonatan Marcelo Zavala Lopez</h1>
-    <p class="subtitle">Gameplay Programmer &amp; Software Engineer</p>
-    <nav class="site-nav">
-      <a href="index.html" class="nav-pill active">Home</a>
-      <a href="#projects" class="nav-pill">Projects</a>
-      <a href="#contact" class="nav-pill">Contact</a>
-    </nav>
-  </header>
+  <div class="site-shell">
+    <header class="site-header">
+      <h1>Jonatan Marcelo Zavala Lopez</h1>
+      <p class="subtitle">Gameplay Programmer &amp; Software Engineer</p>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-pill active">Home</a>
+        <a href="projects.html" class="nav-pill">Projects</a>
+        <a href="#contact" class="nav-pill">Contact</a>
+      </nav>
+    </header>
 
-  <main>
-    <section id="about">
-      <h2>About Me</h2>
-      <p>
-        I build gameplay systems, graphics showcases, and interactive simulations
-        using C++, C#, Unreal Engine 5, Unity, and OpenGL.
-      </p>
-    </section>
+    <main>
+      <section id="about" class="about-split">
+        <div class="about-copy">
+          <h2>Welcome!</h2>
+          <p>
+            I'm Jonatan, a Gameplay Programmer &amp; Software Engineer. I'm pursuing a B.S.
+            in Game Simulation Arts and Sciences (GSAS) with a concentration in Computer Science
+            at Rensselaer Polytechnic Institute.
+          </p>
+          <div class="link-row">
+            <a href="https://github.com/H0SHI04" target="_blank" rel="noopener" class="btn-outline">GitHub</a>
+            <a href="https://www.linkedin.com/in/jonatan-z-lopez-26b03523b/" target="_blank" rel="noopener" class="btn-outline">LinkedIn</a>
+            <a href="mailto:jonlopez0502@gmail.com" class="btn-outline">Email</a>
+          </div>
+        </div>
+        <div class="about-media">
+          <img src="assets/jonatanheadshot.jpg" alt="Jonatan Marcelo Zavala Lopez" class="headshot" />
+        </div>
+      </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
+      <section id="skills">
+        <h2>Skills &amp; Tools</h2>
+        <div class="skill-groups">
+          <div>
+            <strong>Languages</strong>
+            <span class="tag">C++</span>
+            <span class="tag">C#</span>
+            <span class="tag">Python</span>
+            <span class="tag">C</span>
+            <span class="tag">Java</span>
+            <span class="tag">SQL</span>
+          </div>
+          <div>
+            <strong>Engines &amp; Graphics</strong>
+            <span class="tag">Unity</span>
+            <span class="tag">Unreal Engine 5</span>
+            <span class="tag">OpenGL</span>
+          </div>
+          <div>
+            <strong>Workflow</strong>
+            <span class="tag">Git</span>
+            <span class="tag">Perforce</span>
+            <span class="tag">Blender</span>
+            <span class="tag">Aseprite</span>
+          </div>
+        </div>
+      </section>
 
-      <!-- Filter buttons powered by JavaScript -->
-      <div class="filters">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="unity">Unity</button>
-        <button class="filter-btn" data-filter="unreal">Unreal</button>
-        <button class="filter-btn" data-filter="graphics">Graphics / C++</button>
-      </div>
+      <section id="projects">
+        <h2>Projects</h2>
 
-      <div class="project-grid">
-        <article class="card" data-category="unity">
-          <h3>Spectral Rally: Racket 'n Rave</h3>
-          <p>Overworld movement, modular ScriptableObject dialogue, and puzzle managers built in Unity.</p>
-          <span class="tag">Unity</span>
-        </article>
+        <!-- Filter buttons powered by JavaScript -->
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="unity">Unity</button>
+          <button class="filter-btn" data-filter="unreal">Unreal</button>
+          <button class="filter-btn" data-filter="graphics">Graphics / C++</button>
+        </div>
 
-        <article class="card" data-category="graphics">
-          <h3>Persona 5-Inspired UI Showcase</h3>
-          <p>C++ and OpenGL graphics demo featuring FreeType fonts, Bezier bursts, and procedural starburst shaders.</p>
-          <span class="tag">C++ / OpenGL</span>
-        </article>
+        <div class="project-grid">
+          <article class="card" data-category="unity">
+            <h3>Spectral Rally: Racket 'n Rave</h3>
+            <p>Overworld movement, modular ScriptableObject dialogue, and puzzle managers built in Unity.</p>
+            <span class="tag">Unity</span>
+          </article>
 
-        <article class="card" data-category="unreal">
-          <h3>The Expedition for the Abominable Grizzly Bat</h3>
-          <p>UE5 gameplay mechanics, orbital Moonerang projectile, and automated JSON playtest telemetry.</p>
-          <span class="tag">Unreal Engine 5</span>
-        </article>
-      </div>
-    </section>
+          <article class="card" data-category="graphics">
+            <h3>Persona 5-Inspired UI Showcase</h3>
+            <p>C++ and OpenGL graphics demo featuring FreeType fonts, Bezier bursts, and procedural starburst shaders.</p>
+            <span class="tag">C++ / OpenGL</span>
+          </article>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>
-        <a href="https://github.com/H0SHI04" target="_blank" rel="noopener">GitHub</a> •
-        <a href="mailto:youremail@example.com">Email Me</a>
-      </p>
-    </section>
-  </main>
+          <article class="card" data-category="unreal">
+            <h3>The Expedition for the Abominable Grizzly Bat</h3>
+            <p>UE5 gameplay mechanics, orbital Moonerang projectile, and automated JSON playtest telemetry.</p>
+            <span class="tag">Unreal Engine 5</span>
+          </article>
+        </div>
+      </section>
 
-  <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Jonatan Marcelo Zavala Lopez</p>
-  </footer>
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          <a href="https://github.com/H0SHI04" target="_blank" rel="noopener">GitHub</a> &bull;
+          <a href="https://www.linkedin.com/in/jonatan-z-lopez-26b03523b/" target="_blank" rel="noopener">LinkedIn</a> &bull;
+          <a href="mailto:jonlopez0502@gmail.com">jonlopez0502@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Jonatan Marcelo Zavala Lopez</p>
+    </footer>
+  </div>
 
   <script src="script.js"></script>
 </body>
