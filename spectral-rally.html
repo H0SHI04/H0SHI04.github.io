@@ -1,80 +1,51 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Spectral Rally: Racket 'n Rave — Jonatan Marcelo Zavala Lopez</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="site-shell">
-    <header class="site-header">
-      <h1>Jonatan Marcelo Zavala Lopez</h1>
-      <p class="subtitle">Gameplay Programmer &amp; Software Engineer</p>
-      <nav class="site-nav">
-        <a href="index.html" class="nav-pill">Home</a>
-        <a href="projects.html" class="nav-pill active">Projects</a>
-        <a href="index.html#contact" class="nav-pill">Contact</a>
-      </nav>
-    </header>
-
     <main>
       <div class="project-topbar">
         <a href="projects.html" class="back-link">&larr; Back to Projects</a>
-        <div class="project-meta">
-          <span class="tag">Unity</span>
-          <span class="tag">Team Project (7 Weeks Total)</span>
-          <span class="tag">Gameplay &amp; Interaction Programmer</span>
-        </div>
+        <span class="tag">RPI Experimental Game Design</span>
       </div>
 
-      <h2 class="project-title">Spectral Rally: Racket 'n Rave</h2>
+      <div class="project-header-block">
+        <h2 class="project-title">Spectral Rally: Racket 'n Rave</h2>
+        <p class="project-kicker">Rhythm RPG where Aria exorcises ghosts with her Spectral racket</p>
+      </div>
+
+      <div class="spec-strip">
+        <div><span class="spec-label">Role</span><span class="spec-value">Gameplay &amp; Interaction</span></div>
+        <div><span class="spec-label">Engine</span><span class="spec-value">Unity</span></div>
+        <div><span class="spec-label">Timeline</span><span class="spec-value">4 wks + 3 wks polish</span></div>
+        <div><span class="spec-label">Format</span><span class="spec-value">Team Capstone</span></div>
+      </div>
 
       <section class="project-detail">
         <div class="project-copy">
           <p>
-            My final project made in Unity for my Experimental Game Design class at
-            Rensselaer Polytechnic Institute. <em>Spectral Rally</em> is a rhythm RPG where
-            you play as Aria, a ghost exorcist hired to exterminate ghosts using her
-            Spectral racket!
-          </p>
-          <p>
-            This game was made as a collaborative effort over the course of 4 weeks and
-            revisited for polishing and fine-tuning for 3 weeks after the initial prototype.
-          </p>
-          <p>
-            I was primarily a Gameplay and Interaction programmer, taking charge of
-            interactable, UI, and puzzle manager implementation while helping with asset
-            implementation and rhythm game mechanics.
+            Built collaboratively in Unity for Experimental Game Design at RPI, revisited for
+            three weeks of tuning and polish after the initial prototype.
           </p>
 
+          <h3>Systems Owned</h3>
+          <ul>
+            <li>Interactable objects, UI flow, and modular puzzle managers.</li>
+            <li>Asset integration and rhythm-deflection gameplay support.</li>
+            <li>Post-prototype polish passes for responsiveness and clarity.</li>
+          </ul>
+
           <div class="link-row">
-            <a href="https://piperidine.itch.io/spectral-rally-racket-n-rave" target="_blank" rel="noopener" class="btn-outline">Itch.io Page</a>
-            <a href="https://youtu.be/kFQL1MEhkE0?si=pmXDmx_I8zpXlcxt" target="_blank" rel="noopener" class="btn-outline">Trailer Video</a>
-            <a href="https://docs.google.com/document/d/1QnxogIagyG39xr08mjIY3-hc9wZX8OiXOKWpSLenFHE/edit?usp=sharing" target="_blank" rel="noopener" class="btn-outline">Design Document</a>
+            <a href="PASTE_ITCH_IO_URL_HERE" target="_blank" rel="noopener" class="btn-primary">Itch.io Page</a>
+            <a href="PASTE_TRAILER_URL_HERE" target="_blank" rel="noopener" class="btn-outline">Trailer Video</a>
+            <a href="PASTE_GDD_URL_HERE" target="_blank" rel="noopener" class="btn-outline">Design Document</a>
           </div>
         </div>
 
         <div class="project-media">
-          <img
-            src="assets/spectrarally-image1.jpg"
-            alt="Spectral Rally rhythm deflection gameplay with CORE counter and hearts"
-            class="detail-shot"
-          />
-          <img
-            src="assets/spectralrally-image2.jpg"
-            alt="Spectral Rally overworld exploration with Aria and ghosts"
-            class="detail-shot"
-          />
+          <figure class="shot-figure">
+            <img src="assets/spectral-rally-rhythm.png" alt="Spectral Rally rhythm deflection gameplay" class="detail-shot" />
+            <figcaption>Rhythm deflection combat with CORE counter and health HUD.</figcaption>
+          </figure>
+          <figure class="shot-figure">
+            <img src="assets/spectral-rally-overworld.png" alt="Spectral Rally overworld exploration" class="detail-shot" />
+            <figcaption>Overworld exploration and encounter setup around the manor.</figcaption>
+          </figure>
         </div>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <p>&copy; <span id="year"></span> Jonatan Marcelo Zavala Lopez</p>
-    </footer>
-  </div>
-
-  <script src="script.js"></script>
-</body>
-</html>
