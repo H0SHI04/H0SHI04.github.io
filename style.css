@@ -298,3 +298,72 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================================
+   8. PROJECT DETAIL PAGES
+   ========================================================= */
+.project-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.back-link {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.project-title {
+  text-align: center;
+  font-size: 1.85rem;
+  margin-bottom: 1.75rem;
+}
+
+.project-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.project-copy .link-row {
+  margin-top: 1.25rem;
+}
+
+.project-media {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.detail-shot {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border);
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .project-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .project-title {
+    font-size: 1.5rem;
+  }
+}
