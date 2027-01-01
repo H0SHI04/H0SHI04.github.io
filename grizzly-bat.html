@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expedition for the Abominable Grizzly Bat — Jonatan Marcelo Zavala Lopez</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <h1>Jonatan Marcelo Zavala Lopez</h1>
+      <p class="subtitle">Gameplay Programmer &amp; Software Engineer</p>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-pill">Home</a>
+        <a href="projects.html" class="nav-pill active">Projects</a>
+        <a href="index.html#contact" class="nav-pill">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="project-topbar">
+        <a href="projects.html" class="back-link">&larr; Back to Projects</a>
+        <span class="tag">RPI Annual RGS Festival</span>
+      </div>
+
+      <div class="project-header-block">
+        <h2 class="project-title">Expedition for the Abominable Grizzly Bat</h2>
+        <p class="project-kicker">Boss-hunting action game where a space-moth hunter traps giant monsters</p>
+      </div>
+
+      <div class="spec-strip">
+        <div><span class="spec-label">Role</span><span class="spec-value">Primary Programmer</span></div>
+        <div><span class="spec-label">Engine</span><span class="spec-value">Unreal Engine 5</span></div>
+        <div><span class="spec-label">Telemetry</span><span class="spec-value">File Logging &rarr; JSON</span></div>
+        <div><span class="spec-label">Course</span><span class="spec-value">Game Dev II</span></div>
+      </div>
+
+      <section class="project-detail">
+        <div class="project-copy">
+          <p>
+            Game Development II project at RPI built in Unreal Engine 5 and presented at the
+            Annual RGS game festival, focused on trapping and hunting boss monsters.
+          </p>
+
+          <h3>Systems Owned</h3>
+          <ul>
+            <li>UI implementation, core gameplay loop integration, combat, and movement.</li>
+            <li>Playtest pipeline using UE5&rsquo;s File Logging Provider to export JSON metrics.</li>
+            <li>Tracked trap usage and event timings to support design balancing.</li>
+          </ul>
+
+          <div class="link-row">
+            <a href="https://p0rt-a-be11-0.itch.io/theexpedition" target="_blank" rel="noopener" class="btn-primary">Project Page</a>
+          </div>
+        </div>
+
+        <div class="project-media">
+          <figure class="shot-figure">
+            <img src="assets/grizzlybat-image1.jpg" alt="Expedition for the Abominable Grizzly Bat arena combat" class="detail-shot" />
+            <figcaption>Boss arena trapping and combat HUD in Unreal Engine 5.</figcaption>
+          </figure>
+          <figure class="shot-figure">
+            <img src="assets/grizzlybat-image2.jpg" alt="Expedition for the Abominable Grizzly Bat dialogue UI" class="detail-shot" />
+            <figcaption>Dialogue and hunter briefing overlay between encounters.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Jonatan Marcelo Zavala Lopez</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
