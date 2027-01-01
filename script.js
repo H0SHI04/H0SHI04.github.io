@@ -13,11 +13,11 @@ filterButtons.forEach((button) => {
 
     const selectedFilter = button.getAttribute("data-filter");
 
-    // Show or hide cards based on their data-category attribute
+    // Show or hide cards while preserving their CSS flex layout
     projectCards.forEach((card) => {
       const category = card.getAttribute("data-category");
       if (selectedFilter === "all" || category === selectedFilter) {
-        card.style.display = "block";
+        card.style.display = "";
       } else {
         card.style.display = "none";
       }

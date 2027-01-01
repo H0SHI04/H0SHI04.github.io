@@ -160,42 +160,24 @@ a {
 }
 
 /* =========================================================
-   6. PROJECT CARDS (Balanced 2-column grid on desktop)
+   6. PROJECT CARDS (3-column grid on desktop)
    ========================================================= */
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
 }
 
-.card {
-  background: var(--surface-alt);
-  padding: 1.35rem;
-  border-radius: var(--radius-card);
-  border: 1px solid var(--border);
-  display: flex;
-  flex-direction: column;
+@media (max-width: 820px) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
-.card h3 {
-  font-size: 1.15rem;
-  margin-bottom: 0.45rem;
-}
-
-.card p {
-  color: var(--text-muted);
-  font-size: 0.94rem;
-  flex-grow: 1;
-}
-
-.tag {
-  align-self: flex-start;
-  font-size: 0.78rem;
-  font-weight: 600;
-  padding: 0.22rem 0.65rem;
-  border-radius: 999px;
-  background: #e1eef8;
-  color: #1c5a85;
+@media (max-width: 560px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* =========================================================
